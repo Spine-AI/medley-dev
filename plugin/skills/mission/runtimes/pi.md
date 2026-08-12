@@ -3,9 +3,10 @@
 The Pi coding agent, running locally with direct filesystem access. **The bring-your-own-harness
 minimalist** — a small, self-extensible agent on whatever model the user configured in Pi itself.
 
-`pi` appears in the pool **only when the user already has it installed** (both the `pi` agent and its
-`pi-acp` adapter). If it's in your rubric, they chose to have it — but it is also the runtime with the
-fewest guarantees, so the shape of the work matters more here than anywhere else.
+`pi` appears in the pool **only when it is actually installed** (both the `pi` agent and its `pi-acp`
+adapter). Medley offers it in Settings like any other provider and can install both packages, so its
+presence means the user set it up — not necessarily that they sought it out. It is also the runtime
+with the fewest guarantees, so the shape of the work matters more here than anywhere else.
 
 ## Strongest at
 - **Additive, self-contained implementation** — a minimal four-tool harness (`read`, `write`, `edit`,
